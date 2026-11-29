@@ -13,5 +13,8 @@ This is a collaboration project that Mekhi Palmer & Parah Anderson worked on for
 
 ## Contributions
 
-Mekhi Contribution: Planned and Designed the website prototype, as well as implement HTML code for the website. 
-Parah Contribution: Implemented the CSS Code and Implemented the Javascript code for thye website. 
+Mekhi Contribution: HTML content and structure: built all four pages, entered the 60+ player roster data, collected and organized the player and coach photos, and set up the semantic structure (headings, tables, forms, labels, alt text, skip links). Assisted with CSS & JavaScript as well. 
+
+Parah Contribution: CSS and JavaScript: wrote the responsive styling and all interactivity (roster search, filters, sorting, favorites, live stats, unit finder, coach filter, poll, and validated sign-up form)
+
+Contributed Together: planned the site, tested it, deployed it to GitHub Pages, and wrote the README and slides

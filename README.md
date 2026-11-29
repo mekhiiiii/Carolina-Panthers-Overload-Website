@@ -1,6 +1,10 @@
 # ITEC362WebsiteProject
+# Live URL: 
+https://mekhiiiii.github.io/Carolina-Panthers-Overload-Website/index.html
 
-This is a collaboration project that Mekhi Palmer & Parah Anderson worked on for ITEC 362. This project consists of an unofficial fan-made website for the NFL team, Carolina Panthers. Where the intended audience are fans of the Carolina Panthers football team, or football fans in general who wants to learn news about the football team that is shared between the Carolinas! #KEEPPOUNDING
+# Description
+
+This is a collaboration project that Mekhi Palmer & Parah Anderson worked on for ITEC 362. This project consists of an unofficial fan-made website for the NFL team, Carolina Panthers. Where the intended audience are fans of the Carolina Panthers football team or just football fans in general that wants the latest news about the football team that is shared between the Carolinas! #KEEPPOUNDING
 
 ## Change notes
 

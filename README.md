@@ -18,3 +18,9 @@ Mekhi Contribution: HTML content and structure: built all four pages, entered th
 Parah Contribution: CSS and JavaScript: wrote the responsive styling and all interactivity (roster search, filters, sorting, favorites, live stats, unit finder, coach filter, poll, and validated sign-up form)
 
 Contributed Together: planned the site, tested it, deployed it to GitHub Pages, and wrote the README and slides
+
+## Simulations & Limitations
+- The polls and sign-up data are saved only in the browser; they are not stored anywhere.
+- No accounts or login
+- Accessibility was tested manually
+- Unofficial Fan Website
